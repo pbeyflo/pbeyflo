@@ -21,7 +21,7 @@ Me gusta hacer juegos y herramientas pequeñas que resuelven algo concreto, casi
 
 | | |
 |---|---|
-| **Percha** | Armario digital con estilista IA: recorta tus prendas, propone outfits según el tiempo y planifica la maleta. |
+| **Percha** | Armario digital con estilista que funciona sin conexión: recorta tus prendas, propone outfits según el clima y planifica la maleta, sin IA ni APIs. |
 | **JARVIS** | Asistente de voz para macOS con Gemini: HUD, wake word, control del sistema, música, correo y agenda. |
 | **wifi-geo** | Estima dónde está un emisor WiFi/BLE a partir de capturas con GPS, más un radar en vivo. |
 | **grafo-codigo** | Dibuja el grafo de llamadas de un proyecto como un grafo d3 interactivo. |
